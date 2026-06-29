@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:buckshotroulette.com)",
+      "Bash(curl -sL \"https://buckshotroulette.com/fnf\" -o page.html -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\)\")",
+      "Bash(curl -sL \"https://buckshotroulette.com/fnf.embed\" -o embed.html -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\)\")",
+      "Bash(curl -sL \"https://fnffree.io/fnf.embed\" -o embed2.html -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\)\" -e \"https://buckshotroulette.com/\")",
+      "Bash(curl -sL \"https://fnf.kdata1.com/2024/fnf/5201/\" -o game.html -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\)\" -e \"https://fnffree.io/\")",
+      "Bash(curl -sL \"https://fnf.kdata1.com/2024/fnf/5201/Funkin.js\" -o Funkin.js -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\)\" -e \"https://fnf.kdata1.com/2024/fnf/5201/\")",
+      "Bash(python parse_manifest.py)",
+      "Bash(nohup bash download.sh)",
+      "Bash(echo \"started PID $!\")",
+      "Bash(taskkill //F //IM python.exe)",
+      "Bash(python -)",
+      "Bash(python extract_inline.py)",
+      "Bash(bash download_list.sh inline_missing.txt)",
+      "Bash(awk '{printf \"%.1f KB\\\\t%s\\\\n\", $1/1024, $2}')"
+    ]
+  }
+}
